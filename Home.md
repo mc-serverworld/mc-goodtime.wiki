@@ -4,7 +4,7 @@ Wellcome to mc-goodtime wiki.
 
 All stuff (except the images) can be use if you comply with MIT License.
 
-除圖片外的所有內容皆依照MIT license分發
+除圖片外的所有內容皆依照MIT License分發
 
 ```
 MIT License
